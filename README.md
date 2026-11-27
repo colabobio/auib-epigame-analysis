@@ -4,12 +4,18 @@ Analysis of the epigame data. First, download the data from the following zenodo
 
 https://doi.org/10.5281/zenodo.18209231
 
+Put the data files under the ```data/202``` subfolder.
+
 Then, tun the following Jupyter notebooks in order:
 
+* 0-pre-processing
 * 1-data-parsing
 * 2-descriptive-statistics
 * 3-data-models
+* 3b-specification-robustness.ipynb
+* 3c-prospective-belief-mapping.ipynb
 * 4-network-analysis
+* 5-post-epigame-feedback-analysis.ipynb
 
 ## Creating conda environment
 
