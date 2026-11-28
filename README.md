@@ -1,6 +1,10 @@
 # Analysis of AUIB epigame dataset
 
-Analysis of the epigame data. First, download the data from the following zenodo repository:
+Analysis of the epigame data in the manuscript "App-based Epidemic Game to Model Belief-Behavior Mapping and Cost Incentives in Voluntary Quarantine: A Randomized Controlled Trial" ([medRxiv preprint](https://doi.org/10.64898/2026.01.10.26343836)).
+
+## Instructions
+
+First, download the data from the following zenodo repository:
 
 https://doi.org/10.5281/zenodo.18209231
 
